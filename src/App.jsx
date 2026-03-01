@@ -8,6 +8,7 @@ function App() {
         <div className="nav-links">
           <a href="#hero">Home</a>
           <a href="#about">About</a>
+          <a href="#contact">Contact</a>
         </div>
       </nav>
 
@@ -42,6 +43,35 @@ function App() {
             </p>
           </div>
         </div>
+      </section>
+
+      <section id="contact" className="contact">
+        <h2>Contact Us</h2>
+        <p className="contact-intro">
+          Have a question or want to work together? We would love to hear from you.
+          Fill out the form below and our team will get back to you within 24 hours.
+        </p>
+        <form className="contact-form" onSubmit={(e) => e.preventDefault()}>
+          <div className="form-row">
+            <div className="form-group">
+              <label htmlFor="name">Full Name</label>
+              <input type="text" id="name" placeholder="John Doe" />
+            </div>
+            <div className="form-group">
+              <label htmlFor="email">Email Address</label>
+              <input type="email" id="email" placeholder="john@example.com" />
+            </div>
+          </div>
+          <div className="form-group">
+            <label htmlFor="subject">Subject</label>
+            <input type="text" id="subject" placeholder="How can we help?" />
+          </div>
+          <div className="form-group">
+            <label htmlFor="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell us more about your project or question..."></textarea>
+          </div>
+          <button type="submit" className="cta-btn contact-btn">Send Message</button>
+        </form>
       </section>
 
       <footer className="footer">
