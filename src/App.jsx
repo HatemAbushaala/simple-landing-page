@@ -8,6 +8,7 @@ function App() {
         <div className="nav-links">
           <a href="#hero">Home</a>
           <a href="#about">About</a>
+          <a href="#why-us">Why Us</a>
         </div>
       </nav>
 
@@ -39,6 +40,47 @@ function App() {
             <p>
               With years of experience and a passion for quality, we deliver results that
               exceed expectations. Your success is our success.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="why-us" className="why-us">
+        <h2>Why Us</h2>
+        <p className="why-us-intro">
+          We stand apart because we genuinely care about the people we serve. Here is what makes us different.
+        </p>
+        <div className="why-us-grid">
+          <div className="why-us-card">
+            <span className="why-us-number">01</span>
+            <h3>Proven Track Record</h3>
+            <p>
+              Over 200 projects delivered successfully across startups and enterprises alike.
+              Our clients keep coming back because we consistently deliver on our promises.
+            </p>
+          </div>
+          <div className="why-us-card">
+            <span className="why-us-number">02</span>
+            <h3>Customer-First Approach</h3>
+            <p>
+              Every decision we make starts with the end user in mind. We listen, iterate,
+              and refine until the experience feels effortless.
+            </p>
+          </div>
+          <div className="why-us-card">
+            <span className="why-us-number">03</span>
+            <h3>Cutting-Edge Technology</h3>
+            <p>
+              We leverage the latest frameworks and best practices to build products that
+              are fast, scalable, and ready for the future.
+            </p>
+          </div>
+          <div className="why-us-card">
+            <span className="why-us-number">04</span>
+            <h3>Dedicated Support</h3>
+            <p>
+              Our relationship does not end at launch. We provide ongoing support, maintenance,
+              and guidance to ensure long-term success.
             </p>
           </div>
         </div>
