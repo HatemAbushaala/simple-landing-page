@@ -1,6 +1,11 @@
-# React + Vite
+# Simple Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple landing page built with React + Vite, featuring hero and about sections.
+
+## Tech Stack
+
+- React
+- Vite (with HMR and ESLint rules)
 
 Currently, two official plugins are available:
 
